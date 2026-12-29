@@ -1,0 +1,6 @@
+{
+  "name": "Rawach Stunt 20",
+  "description": "A realistic 20-level bike and car stunt game featuring Suzuki Hayabusa, Kawasaki Ninja H2R, BMW S1000RR, Ducati Panigale V4, and Honda Civic Type R with a full upgrade garage and tactile rotate controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
